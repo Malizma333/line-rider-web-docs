@@ -44,6 +44,9 @@ Layer id that the line is on.
 `multiplier?: number`\
 Acceleration multiplier of the line if it does have one.
 
+`width?: number`\
+Overrides the default width; only applicable to green lines.
+
 ## Computed Line
 
 Object associated with track lines and computed data.
